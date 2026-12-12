@@ -2,8 +2,6 @@ resources:
 - deployment.yaml
 - service.yaml
 - route.yaml
-- nginx-deployment.yaml
-- nginx-service.yaml
 - mysql-deployment.yaml
 - mysql-service.yaml
 - mysql-secret.yaml
